@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/robo-frindes/static/css/main.8579d454.css",
+    "main.js": "/robo-frindes/static/js/main.90bc53a6.js",
+    "static/js/453.10db0430.chunk.js": "/robo-frindes/static/js/453.10db0430.chunk.js",
+    "static/media/SEGA.woff": "/robo-frindes/static/media/SEGA.47b4bfa94ef243af4a5b.woff",
+    "index.html": "/robo-frindes/index.html",
+    "main.8579d454.css.map": "/robo-frindes/static/css/main.8579d454.css.map",
+    "main.90bc53a6.js.map": "/robo-frindes/static/js/main.90bc53a6.js.map",
+    "453.10db0430.chunk.js.map": "/robo-frindes/static/js/453.10db0430.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8579d454.css",
+    "static/js/main.90bc53a6.js"
+  ]
+}
